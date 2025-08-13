@@ -1,0 +1,507 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B20E57A-5E1C-48BD-A2E3-A49E14A74381}|Data\\Data.csproj|c:\\users\\tomi\\desktop\\muebleriaback\\data\\migrations\\202508131910212_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B20E57A-5E1C-48BD-A2E3-A49E14A74381}|Data\\Data.csproj|solutionrelative:data\\migrations\\202508131910212_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B20E57A-5E1C-48BD-A2E3-A49E14A74381}|Data\\Data.csproj|c:\\users\\tomi\\desktop\\muebleriaback\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B20E57A-5E1C-48BD-A2E3-A49E14A74381}|Data\\Data.csproj|solutionrelative:data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|c:\\users\\tomi\\desktop\\muebleriaback\\business\\managers\\stockmovimientosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\stockmovimientosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\estadosfacturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\estadosfacturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\productosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\productosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\estadosfacturamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\estadosfacturamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\usuariosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\usuariosmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\perfilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\perfilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A07A45-EECD-449E-A17E-11EBEFF134CB}|Entities\\Entities.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\entities\\entidades\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A07A45-EECD-449E-A17E-11EBEFF134CB}|Entities\\Entities.csproj|solutionrelative:entities\\entidades\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\ventasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\ventasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73A07A45-EECD-449E-A17E-11EBEFF134CB}|Entities\\Entities.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\entities\\entidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73A07A45-EECD-449E-A17E-11EBEFF134CB}|Entities\\Entities.csproj|solutionrelative:entities\\entidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\unidadmedidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\unidadmedidacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\tiposfacturasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\tiposfacturasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\unidadmedidamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\unidadmedidamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\stockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\stockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\perfilesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\perfilesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\mediospagomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\mediospagomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\mediospagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\mediospagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\clientesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\clientesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\categoriasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\categoriasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\facturadetallemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\facturadetallemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\facturatributomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\facturatributomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\webapi\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE6DB2D-A56B-4FFD-9B00-06C6BAF70F6C}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\facturasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\facturasmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\managers\\tufacturaappmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\managers\\tufacturaappmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\business\\entidades\\facturadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB30B68-018B-45ED-AE47-6721F92596E4}|Business\\Business.csproj|solutionrelative:business\\entidades\\facturadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "202508131910212_inicial.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Data\\Migrations\\202508131910212_inicial.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\202508131910212_inicial.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Data\\Migrations\\202508131910212_inicial.cs",
+              "RelativeToolTip": "Data\\Migrations\\202508131910212_inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:10:26.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:09:09.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductosManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\ProductosManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\ProductosManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\ProductosManager.cs",
+              "RelativeToolTip": "Business\\Managers\\ProductosManager.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAuwAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:22:42.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EstadosFacturaController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\EstadosFacturaController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\EstadosFacturaController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\EstadosFacturaController.cs*",
+              "RelativeToolTip": "WebApi\\Controllers\\EstadosFacturaController.cs*",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAGQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:18:54.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StockMovimientosManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\StockMovimientosManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\StockMovimientosManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\StockMovimientosManager.cs",
+              "RelativeToolTip": "Business\\Managers\\StockMovimientosManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:54.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PerfilesController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\PerfilesController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\PerfilesController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\PerfilesController.cs*",
+              "RelativeToolTip": "WebApi\\Controllers\\PerfilesController.cs*",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAgwGMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:32.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwDwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:35.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FacturaController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\FacturaController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\FacturaController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\FacturaController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\FacturaController.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAAMcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:10:55.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EstadosFacturaManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\EstadosFacturaManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\EstadosFacturaManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\EstadosFacturaManager.cs",
+              "RelativeToolTip": "Business\\Managers\\EstadosFacturaManager.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAjwHsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:29.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VentasManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\VentasManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\VentasManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\VentasManager.cs",
+              "RelativeToolTip": "Business\\Managers\\VentasManager.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAIwIUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:16:38.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Entities\\Entidades\\Clientes.cs",
+              "RelativeDocumentMoniker": "Entities\\Entidades\\Clientes.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Entities\\Entidades\\Clientes.cs",
+              "RelativeToolTip": "Entities\\Entidades\\Clientes.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:19:00.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Entidad.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Entities\\Entidad.cs",
+              "RelativeDocumentMoniker": "Entities\\Entidad.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Entities\\Entidad.cs",
+              "RelativeToolTip": "Entities\\Entidad.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:18:03.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuariosManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\UsuariosManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\UsuariosManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\UsuariosManager.cs",
+              "RelativeToolTip": "Business\\Managers\\UsuariosManager.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:16:22.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:16:41.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UnidadMedidaController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\UnidadMedidaController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\UnidadMedidaController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\UnidadMedidaController.cs*",
+              "RelativeToolTip": "WebApi\\Controllers\\UnidadMedidaController.cs*",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAcwGMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:16:22.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TiposFacturasManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\TiposFacturasManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\TiposFacturasManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\TiposFacturasManager.cs",
+              "RelativeToolTip": "Business\\Managers\\TiposFacturasManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:59.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UnidadMedidaManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\UnidadMedidaManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\UnidadMedidaManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\UnidadMedidaManager.cs",
+              "RelativeToolTip": "Business\\Managers\\UnidadMedidaManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:55.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StockController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\StockController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\StockController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\StockController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\StockController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:35.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PerfilesManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\PerfilesManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\PerfilesManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\PerfilesManager.cs",
+              "RelativeToolTip": "Business\\Managers\\PerfilesManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:34.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MediosPagoManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\MediosPagoManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\MediosPagoManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\MediosPagoManager.cs",
+              "RelativeToolTip": "Business\\Managers\\MediosPagoManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:31.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MediosPagoController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\MediosPagoController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\MediosPagoController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\MediosPagoController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\MediosPagoController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:30.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClientesManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\ClientesManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\ClientesManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\ClientesManager.cs",
+              "RelativeToolTip": "Business\\Managers\\ClientesManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:28.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CategoriasManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\CategoriasManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\CategoriasManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\CategoriasManager.cs",
+              "RelativeToolTip": "Business\\Managers\\CategoriasManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:27.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAQwLUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:15.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\WebApi\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAQwNwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:14:14.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FacturaTributoManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\FacturaTributoManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\FacturaTributoManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\FacturaTributoManager.cs",
+              "RelativeToolTip": "Business\\Managers\\FacturaTributoManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:36:19.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FacturaDetalleManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\FacturaDetalleManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\FacturaDetalleManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\FacturaDetalleManager.cs",
+              "RelativeToolTip": "Business\\Managers\\FacturaDetalleManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:29:19.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FacturaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Entidades\\FacturaDTO.cs",
+              "RelativeDocumentMoniker": "Business\\Entidades\\FacturaDTO.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Entidades\\FacturaDTO.cs",
+              "RelativeToolTip": "Business\\Entidades\\FacturaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:18:28.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TuFacturaAppManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\TuFacturaAppManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\TuFacturaAppManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\TuFacturaAppManager.cs",
+              "RelativeToolTip": "Business\\Managers\\TuFacturaAppManager.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAhwE0BAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T17:03:59.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FacturasManager.cs",
+              "DocumentMoniker": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\FacturasManager.cs",
+              "RelativeDocumentMoniker": "Business\\Managers\\FacturasManager.cs",
+              "ToolTip": "C:\\Users\\Tomi\\Desktop\\MuebleriaBack\\Business\\Managers\\FacturasManager.cs",
+              "RelativeToolTip": "Business\\Managers\\FacturasManager.cs",
+              "ViewState": "AgIAACMBAAAAAAAAAAAgwDEBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T17:03:23.221Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

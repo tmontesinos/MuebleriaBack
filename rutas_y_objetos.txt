@@ -1,0 +1,665 @@
+================================================================================
+                    DOCUMENTACIÓN DE RUTAS Y OBJETOS JSON
+                    Sistema de Gestión Antonio Novoa e Hijo
+================================================================================
+
+BASE URL: http://localhost:port/api/
+
+================================================================================
+                                    AUTENTICACIÓN
+================================================================================
+
+POST /usuarios/autenticar
+Descripción: Autentica un usuario en el sistema
+Headers: Content-Type: application/json
+
+Request Body (LoginDTO):
+{
+    "correo": "string",
+    "clave": "string"
+}
+
+Response (200 OK):
+{
+    "Id": 1,
+    "nombre": "string",
+    "correo": "string",
+    "idPerfil": 1,
+    "activo": true,
+    "sucursal": "PINO|MELAMINA",
+    "ultimoAcceso": "2025-01-01T00:00:00"
+}
+
+Response (401 Unauthorized):
+"Credenciales inválidas"
+
+================================================================================
+                                    USUARIOS
+================================================================================
+
+GET /usuarios/obtener-todas
+Descripción: Obtiene todos los usuarios del sistema
+Response: List<Usuarios>
+
+GET /usuarios/obtener/{id}
+Descripción: Obtiene un usuario por su ID
+Response: Usuarios
+
+GET /usuarios/obtener-por-sucursal/{sucursal}
+Descripción: Obtiene usuarios por sucursal (PINO o MELAMINA)
+Response: List<Usuarios>
+
+GET /usuarios/obtener-por-perfil/{idPerfil}
+Descripción: Obtiene usuarios por perfil
+Response: List<Usuarios>
+
+POST /usuarios/nuevo
+Descripción: Crea un nuevo usuario
+Headers: Content-Type: application/json
+
+Request Body (Usuarios):
+{
+    "nombre": "string",
+    "correo": "string",
+    "clave": "string",
+    "idPerfil": 1,
+    "sucursal": "PINO|MELAMINA"
+}
+
+POST /usuarios/editar
+Descripción: Edita un usuario existente
+Headers: Content-Type: application/json
+
+Request Body (Usuarios):
+{
+    "Id": 1,
+    "nombre": "string",
+    "correo": "string",
+    "clave": "string",
+    "idPerfil": 1,
+    "sucursal": "PINO|MELAMINA"
+}
+
+POST /usuarios/actualizar-estado
+Descripción: Actualiza el estado de un usuario
+Headers: Content-Type: application/json
+
+Request Body (ActualizarEstados):
+{
+    "id": 1,
+    "isdelete": false
+}
+
+================================================================================
+                                    PRODUCTOS
+================================================================================
+
+GET /productos/obtener-todos
+Descripción: Obtiene todos los productos
+Response: List<Productos>
+
+GET /productos/obtener/{id}
+Descripción: Obtiene un producto por su ID
+Response: Productos
+
+POST /productos/nuevo
+Descripción: Crea un nuevo producto
+Headers: Content-Type: application/json
+
+Request Body (Productos):
+{
+    "idCategoria": 1,
+    "codigo": "string",
+    "nombre": "string",
+    "precio": 0.00,
+    "stock": 0
+}
+
+POST /productos/editar
+Descripción: Edita un producto existente
+Headers: Content-Type: application/json
+
+Request Body (Productos):
+{
+    "Id": 1,
+    "idCategoria": 1,
+    "codigo": "string",
+    "nombre": "string",
+    "precio": 0.00,
+    "stock": 0
+}
+
+================================================================================
+                                    STOCK
+================================================================================
+
+GET /stock/stock-actual/{idProducto}
+Descripción: Obtiene el stock actual de un producto
+Response: int
+
+GET /stock/verificar-disponibilidad/{idProducto}/{cantidad}
+Descripción: Verifica si hay stock disponible para un producto
+Response: bool
+
+GET /stock/movimientos-producto/{idProducto}
+Descripción: Obtiene movimientos de stock por producto
+Response: List<StockMovimientos>
+
+GET /stock/movimientos-fecha?fechaInicio={date}&fechaFin={date}
+Descripción: Obtiene movimientos de stock por fecha
+Response: List<StockMovimientos>
+
+GET /stock/movimientos-venta/{idVenta}
+Descripción: Obtiene movimientos de stock por venta
+Response: List<StockMovimientos>
+
+GET /stock/movimientos-factura/{idFactura}
+Descripción: Obtiene movimientos de stock por factura
+Response: List<StockMovimientos>
+
+================================================================================
+                                    VENTAS
+================================================================================
+
+GET /ventas/obtener/{id}
+Descripción: Obtiene una venta por su ID
+Response: Ventas
+
+GET /ventas/obtener-todas
+Descripción: Obtiene todas las ventas
+Response: List<Ventas>
+
+GET /ventas/obtener-por-sucursal/{sucursal}
+Descripción: Obtiene ventas por sucursal (PINO o MELAMINA)
+Response: List<Ventas>
+
+POST /ventas/generar
+Descripción: Genera una nueva venta
+Headers: Content-Type: application/json
+
+Request Body (VentaDTO):
+{
+    "idCliente": 1,
+    "idUsuario": 1,
+    "idMedioPago": 1,
+    "fechaVenta": "2025-01-01T00:00:00",
+    "totalVenta": 0.00,
+    "estadoVenta": "PENDIENTE|COMPLETADA|CANCELADA",
+    "sucursal": "PINO|MELAMINA",
+    "observaciones": "string",
+    "detalle": [
+        {
+            "idProducto": 1,
+            "cantidad": 1,
+            "precioUnitario": 0.00,
+            "descuento": 0.00,
+            "total": 0.00
+        }
+    ]
+}
+
+POST /ventas/cancelar
+Descripción: Cancela una venta
+Headers: Content-Type: application/json
+
+Request Body (ActualizarEstados):
+{
+    "id": 1,
+    "isdelete": true
+}
+
+POST /ventas/actualizar-estado
+Descripción: Actualiza el estado de una venta
+Headers: Content-Type: application/json
+
+Request Body (ActualizarEstados):
+{
+    "id": 1,
+    "isdelete": false
+}
+
+================================================================================
+                                    FACTURAS
+================================================================================
+
+GET /facturas/obtener/{id}
+Descripción: Obtiene una factura por su ID
+Response: Facturas
+
+POST /facturas/generar
+Descripción: Genera una nueva factura con integración TuFacturaApp
+Headers: Content-Type: application/json
+
+Request Body (FacturaDTO):
+{
+    "idEstado": 1,
+    "idTipoComprobante": 1,
+    "idCliente": 1,
+    "fecha": "2025-01-01T00:00:00",
+    "total": 0.00,
+    "detalle": [
+        {
+            "idProducto": 1,
+            "cantidad": 1,
+            "precioUnitario": 0.00,
+            "descuento": 0.00,
+            "total": 0.00
+        }
+    ],
+    "tributo": {
+        "idTipoTributo": 1,
+        "baseImponible": 0.00,
+        "alicuota": 0.00,
+        "importe": 0.00
+    }
+}
+
+POST /facturas/cancelar
+Descripción: Cancela una factura con integración TuFacturaApp
+Headers: Content-Type: application/json
+
+Request Body (ActualizarEstados):
+{
+    "id": 1,
+    "isdelete": true
+}
+
+POST /facturas/actualizar-estado
+Descripción: Actualiza el estado de una factura
+Headers: Content-Type: application/json
+
+Request Body (ActualizarEstados):
+{
+    "id": 1,
+    "isdelete": false
+}
+
+POST /facturas/sincronizar-estado/{id}
+Descripción: Sincroniza el estado de una factura con TuFacturaApp
+Response: bool
+
+GET /facturas/estado-tufacturaapp/{id}
+Descripción: Obtiene el estado de una factura en TuFacturaApp
+Response: FacturaResponse
+
+GET /facturas/datos-nota-credito/{id}
+Descripción: Obtiene información para generar nota de crédito
+Response: FacturaDTO
+
+GET /facturas/prefijo-nota-credito/{prefijo}
+Descripción: Obtiene el prefijo de nota de crédito
+Response: string
+
+================================================================================
+                                    CLIENTES
+================================================================================
+
+GET /clientes/obtener-todos
+Descripción: Obtiene todos los clientes
+Response: List<Clientes>
+
+GET /clientes/obtener/{id}
+Descripción: Obtiene un cliente por su ID
+Response: Clientes
+
+POST /clientes/nuevo
+Descripción: Crea un nuevo cliente
+Headers: Content-Type: application/json
+
+Request Body (Clientes):
+{
+    "nombre": "string",
+    "apellido": "string",
+    "email": "string",
+    "telefono": "string",
+    "direccion": "string"
+}
+
+POST /clientes/editar
+Descripción: Edita un cliente existente
+Headers: Content-Type: application/json
+
+Request Body (Clientes):
+{
+    "Id": 1,
+    "nombre": "string",
+    "apellido": "string",
+    "email": "string",
+    "telefono": "string",
+    "direccion": "string"
+}
+
+================================================================================
+                                    EVENTOS LOG
+================================================================================
+
+GET /eventos-log/obtener-todos
+Descripción: Obtiene todos los eventos de log
+Response: List<EventosLog>
+
+GET /eventos-log/obtener/{id}
+Descripción: Obtiene un evento por su ID
+Response: EventosLog
+
+GET /eventos-log/obtener-por-usuario/{idUsuario}
+Descripción: Obtiene eventos por usuario
+Response: List<EventosLog>
+
+GET /eventos-log/obtener-por-modulo/{modulo}
+Descripción: Obtiene eventos por módulo
+Response: List<EventosLog>
+
+GET /eventos-log/obtener-por-fecha?fechaInicio={date}&fechaFin={date}
+Descripción: Obtiene eventos por fecha
+Response: List<EventosLog>
+
+GET /eventos-log/obtener-por-accion/{accion}
+Descripción: Obtiene eventos por acción
+Response: List<EventosLog>
+
+POST /eventos-log/registrar
+Descripción: Registra un nuevo evento
+Headers: Content-Type: application/json
+
+Request Body (EventosLog):
+{
+    "idUsuario": 1,
+    "accion": "string",
+    "modulo": "string",
+    "descripcion": "string",
+    "datosAnteriores": "string",
+    "datosNuevos": "string",
+    "ipAddress": "string",
+    "userAgent": "string"
+}
+
+================================================================================
+                                    CATEGORÍAS
+================================================================================
+
+GET /categorias/obtener-todos
+Descripción: Obtiene todas las categorías
+Response: List<Categoria>
+
+GET /categorias/obtener/{id}
+Descripción: Obtiene una categoría por su ID
+Response: Categoria
+
+POST /categorias/nuevo
+Descripción: Crea una nueva categoría
+Headers: Content-Type: application/json
+
+Request Body (Categoria):
+{
+    "nombre": "string"
+}
+
+POST /categorias/editar
+Descripción: Edita una categoría existente
+Headers: Content-Type: application/json
+
+Request Body (Categoria):
+{
+    "Id": 1,
+    "nombre": "string"
+}
+
+================================================================================
+                                    PERFILES
+================================================================================
+
+GET /perfiles/obtener-todos
+Descripción: Obtiene todos los perfiles
+Response: List<Perfiles>
+
+GET /perfiles/obtener/{id}
+Descripción: Obtiene un perfil por su ID
+Response: Perfiles
+
+POST /perfiles/nuevo
+Descripción: Crea un nuevo perfil
+Headers: Content-Type: application/json
+
+Request Body (Perfiles):
+{
+    "nombre": "string"
+}
+
+POST /perfiles/editar
+Descripción: Edita un perfil existente
+Headers: Content-Type: application/json
+
+Request Body (Perfiles):
+{
+    "Id": 1,
+    "nombre": "string"
+}
+
+================================================================================
+                                    MEDIOS DE PAGO
+================================================================================
+
+GET /medios-pago/obtener-todos
+Descripción: Obtiene todos los medios de pago
+Response: List<MediosPagos>
+
+GET /medios-pago/obtener/{id}
+Descripción: Obtiene un medio de pago por su ID
+Response: MediosPagos
+
+POST /medios-pago/nuevo
+Descripción: Crea un nuevo medio de pago
+Headers: Content-Type: application/json
+
+Request Body (MediosPagos):
+{
+    "nombre": "string"
+}
+
+POST /medios-pago/editar
+Descripción: Edita un medio de pago existente
+Headers: Content-Type: application/json
+
+Request Body (MediosPagos):
+{
+    "Id": 1,
+    "nombre": "string"
+}
+
+================================================================================
+                                    UNIDADES DE MEDIDA
+================================================================================
+
+GET /unidad-medida/obtener-todos
+Descripción: Obtiene todas las unidades de medida
+Response: List<UnidadMedida>
+
+GET /unidad-medida/obtener/{id}
+Descripción: Obtiene una unidad de medida por su ID
+Response: UnidadMedida
+
+POST /unidad-medida/nuevo
+Descripción: Crea una nueva unidad de medida
+Headers: Content-Type: application/json
+
+Request Body (UnidadMedida):
+{
+    "nombre": "string"
+}
+
+POST /unidad-medida/editar
+Descripción: Edita una unidad de medida existente
+Headers: Content-Type: application/json
+
+Request Body (UnidadMedida):
+{
+    "Id": 1,
+    "nombre": "string"
+}
+
+================================================================================
+                                    ESTADOS DE FACTURA
+================================================================================
+
+GET /estados-factura/obtener-todos
+Descripción: Obtiene todos los estados de factura
+Response: List<EstadosFactura>
+
+GET /estados-factura/obtener/{id}
+Descripción: Obtiene un estado de factura por su ID
+Response: EstadosFactura
+
+POST /estados-factura/nuevo
+Descripción: Crea un nuevo estado de factura
+Headers: Content-Type: application/json
+
+Request Body (EstadosFactura):
+{
+    "nombre": "string"
+}
+
+POST /estados-factura/editar
+Descripción: Edita un estado de factura existente
+Headers: Content-Type: application/json
+
+Request Body (EstadosFactura):
+{
+    "Id": 1,
+    "nombre": "string"
+}
+
+================================================================================
+                                    CÓDIGOS DE RESPUESTA HTTP
+================================================================================
+
+200 OK: Operación exitosa
+201 Created: Recurso creado exitosamente
+400 Bad Request: Datos de entrada inválidos
+401 Unauthorized: No autorizado
+404 Not Found: Recurso no encontrado
+500 Internal Server Error: Error interno del servidor
+
+================================================================================
+                                    NOTAS IMPORTANTES
+================================================================================
+
+1. Todas las rutas requieren CORS habilitado
+2. Los objetos que heredan de Entidad incluyen automáticamente:
+   - Id: int
+   - IsDeleted: bool
+   - fechaCreacion: DateTime?
+   - userLog: string
+   - fechaLog: DateTime?
+
+3. Los perfiles de usuario son:
+   - ADMINISTRADOR: Acceso completo al sistema
+   - VENDEDOR PINO: Acceso solo a productos de pino
+   - VENDEDOR MELAMINA: Acceso solo a productos de melamina
+
+4. Las sucursales son:
+   - PINO: Sucursal 1 (Productos de pino)
+   - MELAMINA: Sucursal 2 (Productos de melamina)
+
+5. Los estados de venta son:
+   - PENDIENTE: Venta creada pero no completada
+   - COMPLETADA: Venta finalizada exitosamente
+   - CANCELADA: Venta cancelada
+
+6. La integración con TuFacturaApp maneja:
+   - Generación de facturas electrónicas
+   - Cancelación de facturas
+   - Sincronización de estados
+   - Generación de notas de crédito
+
+7. El sistema de stock:
+   - Se actualiza automáticamente con cada venta/factura
+   - Registra todos los movimientos (entradas/salidas)
+   - No permite stock negativo
+   - Restaura stock al cancelar ventas
+
+8. El sistema de logs:
+   - Registra todas las acciones de usuarios
+   - Permite auditoría completa
+   - Incluye información de IP y User Agent
+   - Se puede filtrar por usuario, módulo, fecha y acción
+
+================================================================================
+                                    EJEMPLOS DE USO
+================================================================================
+
+1. Autenticar usuario:
+POST /api/usuarios/autenticar
+{
+    "correo": "admin@antonionovoa.com",
+    "clave": "password123"
+}
+
+2. Crear una venta:
+POST /api/ventas/generar
+{
+    "idCliente": 1,
+    "idUsuario": 1,
+    "idMedioPago": 1,
+    "fechaVenta": "2025-01-01T10:00:00",
+    "totalVenta": 1500.00,
+    "estadoVenta": "COMPLETADA",
+    "sucursal": "PINO",
+    "observaciones": "Venta al contado",
+    "detalle": [
+        {
+            "idProducto": 1,
+            "cantidad": 2,
+            "precioUnitario": 750.00,
+            "descuento": 0.00,
+            "total": 1500.00
+        }
+    ]
+}
+
+3. Generar factura:
+POST /api/facturas/generar
+{
+    "idEstado": 1,
+    "idTipoComprobante": 1,
+    "idCliente": 1,
+    "fecha": "2025-01-01T10:00:00",
+    "total": 1500.00,
+    "detalle": [
+        {
+            "idProducto": 1,
+            "cantidad": 2,
+            "precioUnitario": 750.00,
+            "descuento": 0.00,
+            "total": 1500.00
+        }
+    ],
+    "tributo": {
+        "idTipoTributo": 1,
+        "baseImponible": 1500.00,
+        "alicuota": 21.00,
+        "importe": 315.00
+    }
+}
+
+4. Verificar stock:
+GET /api/stock/verificar-disponibilidad/1/5
+
+5. Obtener movimientos de stock:
+GET /api/stock/movimientos-producto/1
+
+6. Registrar evento:
+POST /api/eventos-log/registrar
+{
+    "idUsuario": 1,
+    "accion": "CREAR",
+    "modulo": "VENTAS",
+    "descripcion": "Se creó una nueva venta",
+    "datosAnteriores": null,
+    "datosNuevos": "{\"idVenta\": 1, \"total\": 1500.00}",
+    "ipAddress": "192.168.1.100",
+    "userAgent": "Mozilla/5.0..."
+}
+
+================================================================================
+                                    FIN DE DOCUMENTACIÓN
+================================================================================

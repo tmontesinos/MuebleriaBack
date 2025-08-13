@@ -1,0 +1,278 @@
+{
+  "proyecto": "Sistema de Gestión Antonio Novoa e Hijo",
+  "version": "2.0",
+  "fecha": "2025-01-13",
+  "descripcion": "Sistema web de gestión, administración y ventas para mueblería con integración TuFacturaApp",
+  "requerimientos": {
+    "funcionales": {
+      "RF001": {
+        "id": "RF001",
+        "titulo": "Gestión de Productos y Stock",
+        "descripcion": "Sistema completo de gestión de productos con control de inventario",
+        "prioridad": "Alta",
+        "criterios": [
+          "CRUD completo de productos",
+          "Control de stock mínimo",
+          "Categorización de productos",
+          "Unidades de medida",
+          "Precios y descripciones"
+        ]
+      },
+      "RF002": {
+        "id": "RF002",
+        "titulo": "Administración de Ventas",
+        "descripcion": "Sistema de ventas con múltiples medios de pago",
+        "prioridad": "Alta",
+        "criterios": [
+          "Registro de ventas",
+          "Múltiples medios de pago",
+          "Cálculo automático de totales",
+          "Control de stock en ventas"
+        ]
+      },
+      "RF003": {
+        "id": "RF003",
+        "titulo": "Facturación Electrónica",
+        "descripcion": "Integración con API ARCA (ex AFIP) para facturación electrónica",
+        "prioridad": "Crítica",
+        "criterios": [
+          "Generación de facturas electrónicas",
+          "Integración con TuFacturaApp",
+          "Múltiples tipos de comprobantes",
+          "Gestión de CAE",
+          "Generación de PDFs"
+        ]
+      },
+      "RF004": {
+        "id": "RF004",
+        "titulo": "Gestión de Perfiles de Usuario",
+        "descripcion": "Sistema de roles y permisos por sucursal",
+        "prioridad": "Alta",
+        "criterios": [
+          "Perfil Administrador",
+          "Perfil Vendedor Pino (Sucursal 1)",
+          "Perfil Vendedor Melamina (Sucursal 2)",
+          "Control de acceso por sucursal"
+        ]
+      },
+      "RF005": {
+        "id": "RF005",
+        "titulo": "Registro de Eventos y Auditoría",
+        "descripcion": "Log completo de acciones realizadas por cada usuario",
+        "prioridad": "Media",
+        "criterios": [
+          "Registro de userLog y fechaLog",
+          "Traza de acciones por usuario",
+          "Historial de cambios"
+        ]
+      },
+      "RF006": {
+        "id": "RF006",
+        "titulo": "Base de Datos Unificada",
+        "descripcion": "Gestión y control de stock centralizado",
+        "prioridad": "Alta",
+        "criterios": [
+          "Base de datos única",
+          "Control centralizado de stock",
+          "Sincronización entre sucursales"
+        ]
+      },
+      "RF007": {
+        "id": "RF007",
+        "titulo": "Generación de Comprobantes",
+        "descripcion": "Múltiples tipos de documentos comerciales",
+        "prioridad": "Alta",
+        "criterios": [
+          "Facturas",
+          "Notas de Crédito",
+          "Notas de Débito",
+          "Remitos para transportista"
+        ]
+      },
+      "RF008": {
+        "id": "RF008",
+        "titulo": "Configuración Adaptable",
+        "descripcion": "Sistema modular para futuras integraciones",
+        "prioridad": "Media",
+        "criterios": [
+          "Arquitectura modular",
+          "Preparado para MercadoLibre",
+          "Preparado para Instagram",
+          "Preparado para lectura QR/barras",
+          "Preparado para APIs adicionales"
+        ]
+      }
+    },
+    "datos_maestros": {
+      "DM001": {
+        "id": "DM001",
+        "titulo": "Tipos de Comprobantes",
+        "descripcion": "Configuración de tipos de facturas y comprobantes",
+        "requerido": true,
+        "elementos": [
+          "Factura A, B, C, M, E",
+          "Notas de Crédito A, B, C, M, E",
+          "Notas de Débito A, B, C, M, E",
+          "Tickets A, B, C, M, E",
+          "Comprobantes especiales (Recibo, Presupuesto, Remito)"
+        ]
+      },
+      "DM002": {
+        "id": "DM002",
+        "titulo": "Estados de Factura",
+        "descripcion": "Estados del flujo de facturación AFIP",
+        "requerido": true,
+        "elementos": [
+          "PENDIENTE",
+          "APROBADO",
+          "RECHAZADO",
+          "CANCELADO",
+          "ERROR"
+        ]
+      },
+      "DM003": {
+        "id": "DM003",
+        "titulo": "Alicuotas de IVA",
+        "descripcion": "Configuración de alícuotas impositivas argentinas",
+        "requerido": true,
+        "elementos": [
+          "IVA 21%",
+          "IVA 10.5%",
+          "IVA 27%",
+          "IVA 0%",
+          "IVA 2.5%"
+        ]
+      },
+      "DM004": {
+        "id": "DM004",
+        "titulo": "Unidades de Medida",
+        "descripcion": "Unidades para productos",
+        "requerido": true,
+        "elementos": [
+          "Unidad",
+          "Kilogramo",
+          "Metro",
+          "Metro Cuadrado",
+          "Otros según necesidad"
+        ]
+      },
+      "DM005": {
+        "id": "DM005",
+        "titulo": "Medios de Pago",
+        "descripcion": "Formas de pago disponibles",
+        "requerido": true,
+        "elementos": [
+          "Efectivo",
+          "Tarjeta de Débito",
+          "Tarjeta de Crédito",
+          "Transferencia Bancaria",
+          "Mercado Pago"
+        ]
+      },
+      "DM006": {
+        "id": "DM006",
+        "titulo": "Categorías de Productos",
+        "descripcion": "Clasificación de productos de mueblería",
+        "requerido": true,
+        "elementos": [
+          "Muebles de Living",
+          "Muebles de Dormitorio",
+          "Muebles de Cocina",
+          "Colchones",
+          "Decoración"
+        ]
+      },
+      "DM007": {
+        "id": "DM007",
+        "titulo": "Perfiles de Usuario",
+        "descripcion": "Roles del sistema",
+        "requerido": true,
+        "elementos": [
+          "Administrador",
+          "Vendedor",
+          "Cajero",
+          "Almacén",
+          "Contador"
+        ]
+      },
+      "DM008": {
+        "id": "DM008",
+        "titulo": "Sucursales",
+        "descripcion": "Configuración de sucursales",
+        "requerido": true,
+        "elementos": [
+          "Sucursal Central",
+          "Sucursal 1 (Pino)",
+          "Sucursal 2 (Melamina)"
+        ]
+      }
+    },
+    "tecnicos": {
+      "RT001": {
+        "id": "RT001",
+        "titulo": "Integración TuFacturaApp",
+        "descripcion": "API REST para facturación electrónica",
+        "prioridad": "Crítica",
+        "criterios": [
+          "Autenticación con API_KEY, API_TOKEN, USER_TOKEN",
+          "Generación de comprobantes",
+          "Consulta de estados",
+          "Cancelación de comprobantes",
+          "Manejo de errores y reintentos"
+        ]
+      },
+      "RT002": {
+        "id": "RT002",
+        "titulo": "Logging Unificado",
+        "descripcion": "Sistema de logging con log4net",
+        "prioridad": "Alta",
+        "criterios": [
+          "Uso consistente de log4",
+          "Registro de userLog y fechaLog",
+          "Logs de auditoría",
+          "Manejo de errores"
+        ]
+      },
+      "RT003": {
+        "id": "RT003",
+        "titulo": "Arquitectura en Capas",
+        "descripcion": "Separación de responsabilidades",
+        "prioridad": "Alta",
+        "criterios": [
+          "Entidades",
+          "Repositorios",
+          "Managers",
+          "Controladores",
+          "DTOs"
+        ]
+      },
+      "RT004": {
+        "id": "RT004",
+        "titulo": "Base de Datos",
+        "descripcion": "Entity Framework con SQL Server",
+        "prioridad": "Alta",
+        "criterios": [
+          "Code First",
+          "Migrations",
+          "Soft Delete",
+          "Auditoría automática"
+        ]
+      }
+    }
+  },
+  "condiciones_economicas": {
+    "costo_desarrollo": 850000.00,
+    "moneda": "ARS",
+    "tiempo_estimado": "2 meses",
+    "soporte_mensual": 70000.00,
+    "incluye_hosting": true,
+    "incluye_apis": true,
+    "excluye_dominio": true
+  },
+  "integraciones_futuras": [
+    "MercadoLibre",
+    "Instagram",
+    "Lectura QR/Código de barras",
+    "APIs adicionales"
+  ]
+}

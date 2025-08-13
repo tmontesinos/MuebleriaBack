@@ -1,0 +1,575 @@
+{
+  "info": {
+    "name": "Sistema Antonio Novoa e Hijo - Smoke Tests",
+    "description": "Pruebas de humo para verificar el funcionamiento básico del sistema",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "2.0"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://api.antonionovoa.com",
+      "type": "string"
+    },
+    {
+      "key": "adminToken",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "📊 Datos Maestros",
+      "item": [
+        {
+          "name": "Listar Tipos de Facturas",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/tiposfacturas/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["tiposfacturas", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Estados de Factura",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/estadosfactura/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["estadosfactura", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Alicuotas de IVA",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/alicuotaiva/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["alicuotaiva", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Unidades de Medida",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/unidadmedida/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["unidadmedida", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Medios de Pago",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/mediospago/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["mediospago", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Categorías",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/categoria/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["categoria", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Perfiles",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/perfiles/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["perfiles", "listar"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "🏢 Sucursales",
+      "item": [
+        {
+          "name": "Listar Sucursales",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/sucursales/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["sucursales", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Sucursal por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/sucursales/obtener/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["sucursales", "obtener", "1"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "👤 Usuarios",
+      "item": [
+        {
+          "name": "Listar Usuarios",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/usuarios/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["usuarios", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Usuario por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/usuarios/obtener/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["usuarios", "obtener", "1"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "👥 Clientes",
+      "item": [
+        {
+          "name": "Listar Clientes",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["clientes", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Cliente por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/obtener/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["clientes", "obtener", "1"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "📦 Productos",
+      "item": [
+        {
+          "name": "Listar Productos",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["productos", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Producto por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos/obtener/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["productos", "obtener", "1"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "🛒 Ventas",
+      "item": [
+        {
+          "name": "Listar Ventas",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/ventas/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["ventas", "listar"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Venta por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/ventas/obtener/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["ventas", "obtener", "1"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "🧾 Facturas",
+      "item": [
+        {
+          "name": "Obtener Factura por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/facturas/obtener/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["facturas", "obtener", "1"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Estado TuFacturaApp",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/facturas/estado-tufacturaapp/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["facturas", "estado-tufacturaapp", "1"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "📈 Stock",
+      "item": [
+        {
+          "name": "Alertas de Stock",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/stock/alertas",
+              "host": ["{{baseUrl}}"],
+              "path": ["stock", "alertas"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Movimientos de Stock",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/stock/movimientos/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["stock", "movimientos", "1"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "📝 Eventos Log",
+      "item": [
+        {
+          "name": "Listar Eventos",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/eventoslog/listar",
+              "host": ["{{baseUrl}}"],
+              "path": ["eventoslog", "listar"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "🧪 Pruebas de Integración",
+      "item": [
+        {
+          "name": "Crear Producto de Prueba",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"TEST001\",\n  \"nombre\": \"Producto de Prueba\",\n  \"descripcion\": \"Producto para pruebas de humo\",\n  \"precio\": 1000.00,\n  \"stock\": 10,\n  \"stockMinimo\": 2,\n  \"idCategoria\": 1,\n  \"idUnidadMedida\": 1\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/productos/crear",
+              "host": ["{{baseUrl}}"],
+              "path": ["productos", "crear"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Cliente de Prueba",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"apellidoYnombre\": \"Cliente de Prueba\",\n  \"email\": \"test@cliente.com\",\n  \"telefono\": \"011-9999-9999\",\n  \"direccion\": \"Calle Test 999\",\n  \"localidad\": \"Buenos Aires\",\n  \"provincia\": \"Buenos Aires\",\n  \"codigoPostal\": \"9999\",\n  \"cuit\": \"20-99999999-9\",\n  \"tipoDocumento\": \"CUIT\",\n  \"numeroDocumento\": \"20999999999\",\n  \"condicionIva\": \"Consumidor Final\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/clientes/crear",
+              "host": ["{{baseUrl}}"],
+              "path": ["clientes", "crear"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear Venta de Prueba",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"idCliente\": 1,\n  \"idMedioPago\": 1,\n  \"detalles\": [\n    {\n      \"idProducto\": 1,\n      \"cantidad\": 1,\n      \"precioUnitario\": 120000.00\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/ventas/crear",
+              "host": ["{{baseUrl}}"],
+              "path": ["ventas", "crear"]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// Script de pre-request para configuración global",
+          "console.log('Ejecutando prueba: ' + pm.info.requestName);"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// Script de test para validaciones básicas",
+          "pm.test('Status code is 200', function () {",
+          "    pm.response.to.have.status(200);",
+          "});",
+          "",
+          "pm.test('Response time is less than 2000ms', function () {",
+          "    pm.expect(pm.response.responseTime).to.be.below(2000);",
+          "});",
+          "",
+          "pm.test('Response has required headers', function () {",
+          "    pm.response.to.have.header('Content-Type');",
+          "    pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json');",
+          "});",
+          "",
+          "if (pm.response.code === 200) {",
+          "    pm.test('Response is valid JSON', function () {",
+          "        pm.response.to.be.json;",
+          "    });",
+          "}",
+          "",
+          "console.log('Test completado: ' + pm.info.requestName);"
+        ]
+      }
+    }
+  ]
+}
